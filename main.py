@@ -114,6 +114,7 @@ def sr(B,w,d,a,b,pl):
  return bv
 def ch(B,w):
  ms=gn(B,w);bm=ms[0];N[0]=0;d=0
+ if len(ms)==1:return ms[0]
  try:
   while 1:
    d+=1;a=-10**9
